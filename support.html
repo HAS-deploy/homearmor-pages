@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>HouseholdOS — Support</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root { color-scheme: light dark; }
+  body { font: 16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; max-width: 720px; margin: 2rem auto; padding: 0 1.25rem; }
+  h1 { font-size: 2rem; }
+  h2 { margin-top: 2rem; }
+  .sub { opacity: 0.7; }
+</style>
+</head>
+<body>
+<p><a href="index.html">← HouseholdOS</a></p>
+<h1>Support</h1>
+
+<h2>Contact</h2>
+<p>Email: <a href="mailto:tony@custody-compass.com">tony@custody-compass.com</a></p>
+<p>We read every message. Please include your device (iPhone / iPad model), iOS version, and HouseholdOS version (Settings → About → Version).</p>
+
+<h2>Frequently asked</h2>
+
+<h3>Where is my data stored?</h3>
+<p>All data lives on your device, inside the app's sandbox. HouseholdOS does not upload anything to a server — there is no server.</p>
+
+<h3>How do I move HouseholdOS to a new device?</h3>
+<p>On the old device, go to <strong>Settings → Data → Export JSON</strong>. Save the file (AirDrop, iCloud Drive, email to yourself — whatever is easiest). On the new device, install HouseholdOS and use <strong>Settings → Data → Import JSON</strong>. The import creates a pre-import backup automatically in case you want to undo.</p>
+
+<h3>How do I protect sensitive documents?</h3>
+<p>Go to <strong>Settings → Security</strong>. Enable "Require Face ID / Touch ID on launch" or "Auth only for documents (sensitive mode)". Documents are also encrypted at rest with AES-GCM regardless of these settings.</p>
+
+<h3>How do I disable the sample data?</h3>
+<p>Seeded sample data only appears on debug builds. On the App Store release, you start with an empty household and the onboarding lets you optionally add sample data, which you can later remove via <strong>Settings → Delete all data</strong> or by editing individual items.</p>
+
+<h3>Will there ever be iCloud sync?</h3>
+<p>HouseholdOS is intentionally local-first. If it ever adds optional sync, it will be opt-in and documented in the privacy policy.</p>
+
+<h3>I found a bug.</h3>
+<p>Please email a description and, if possible, steps to reproduce. Screen recordings or screenshots help enormously.</p>
+
+<p class="sub">© 2026 HomeArmor Services</p>
+</body>
+</html>

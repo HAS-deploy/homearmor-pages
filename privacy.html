@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>HouseholdOS — Privacy Policy</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root { color-scheme: light dark; }
+  body { font: 16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; max-width: 720px; margin: 2rem auto; padding: 0 1.25rem; }
+  h1 { font-size: 2rem; }
+  h2 { margin-top: 2rem; }
+  code { background: rgba(127,127,127,0.15); padding: 2px 6px; border-radius: 4px; }
+  .sub { opacity: 0.7; }
+</style>
+</head>
+<body>
+<p><a href="index.html">← HouseholdOS</a></p>
+<h1>Privacy Policy</h1>
+<p class="sub">Last updated: April 16, 2026</p>
+
+<p>HouseholdOS is designed so we never see your data. This policy describes what the app does and does not do with the information you enter.</p>
+
+<h2>What we collect</h2>
+<p><strong>Nothing.</strong> HouseholdOS does not have a server. It does not create an account. It does not transmit your bills, tasks, documents, members, or expirations anywhere. There is no analytics SDK, no crash reporter, and no advertising network in the app.</p>
+
+<h2>What is stored on your device</h2>
+<ul>
+  <li><strong>A local database</strong> containing the households, members, bills, tasks, and expiration records you create. This lives inside the app's sandbox on your device.</li>
+  <li><strong>An encrypted document vault.</strong> Any documents you import are encrypted with AES-GCM (via Apple's CryptoKit) before being written to disk. The encryption key is generated on-device and stored in the iOS Keychain with the <code>kSecAttrAccessibleAfterFirstUnlockThisDeviceOnly</code> protection class.</li>
+  <li><strong>User preferences</strong> (notification and quiet-hours settings, auto-lock preference, onboarding state) stored in iOS <code>UserDefaults</code>.</li>
+  <li><strong>Local notifications</strong> scheduled with <code>UNUserNotificationCenter</code>. Delivery is handled by iOS entirely on-device; nothing goes through a push server.</li>
+</ul>
+
+<h2>Permissions the app may ask for</h2>
+<ul>
+  <li><strong>Face ID / Touch ID / passcode</strong> — optional. Used only if you turn on app lock or sensitive-documents mode in Settings.</li>
+  <li><strong>Camera</strong> — only if you choose to attach a photo (for example, a receipt).</li>
+  <li><strong>Photo library</strong> — only if you choose to import a photo from your library.</li>
+  <li><strong>Notifications</strong> — requested when you opt in to reminders. You can disable any time in iOS Settings → Notifications.</li>
+</ul>
+
+<h2>Tracking</h2>
+<p>HouseholdOS does not use the Advertising Identifier (IDFA), does not call the App Tracking Transparency framework, and does not share data with third parties. The app's Privacy Manifest declares no collected data types.</p>
+
+<h2>Network</h2>
+<p>HouseholdOS makes no network requests. You can verify this by using the app in airplane mode — every feature continues to work.</p>
+
+<h2>Exporting and deleting your data</h2>
+<ul>
+  <li>Settings → Data → <strong>Export JSON</strong> writes a single file you control. You can move it to another device, archive it, or read it yourself — it is a documented JSON format.</li>
+  <li>Settings → <strong>Delete all data</strong> removes the database, the encrypted document vault, the Keychain key, and all local backups. This action is final and irreversible.</li>
+</ul>
+
+<h2>Children's privacy</h2>
+<p>HouseholdOS does not collect personal information from anyone, including children under 13. The app is suitable for all ages.</p>
+
+<h2>Changes to this policy</h2>
+<p>If this policy changes, the new version will be published at this URL with an updated "Last updated" date.</p>
+
+<h2>Contact</h2>
+<p>Questions or privacy concerns: <a href="mailto:tony@custody-compass.com">tony@custody-compass.com</a></p>
+
+<p class="sub">© 2026 HomeArmor Services</p>
+</body>
+</html>
